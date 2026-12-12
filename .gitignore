@@ -1,0 +1,11 @@
+﻿node_modules
+.next
+.env
+.env.local
+backend/data/content.json
+backend/public/uploads/*
+!backend/public/uploads/.gitkeep
+frontend/.next
+admin/.next
+npm-debug.log*
+.DS_Store
