@@ -140,7 +140,7 @@ export default function AdminPage() {
       <div className="admin-top">
         <div className="admin-brand"><img src="/logo.png" alt="IdeaPad" /><div><b>IdeaPad Admin</b><span>Edit every page, text, and poster</span></div></div>
         <div className="row-actions">
-          <a className="btn btn-outline btn-sm" href={process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000"} target="_blank" rel="noreferrer">View website</a>
+          <a className="btn btn-outline btn-sm" href={process.env.NEXT_PUBLIC_SITE_URL || "/"} target="_blank" rel="noreferrer">View website</a>
           <button className="btn btn-outline btn-sm" onClick={logout}>Log out</button>
           <button className="btn btn-sm" onClick={save} disabled={saving}>{saving ? "Saving..." : "Save changes"}</button>
         </div>
@@ -458,3 +458,4 @@ export default function AdminPage() {
     </div>
   );
 }
+
